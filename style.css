@@ -1,0 +1,111 @@
+
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1b1b2f;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+  }  
+
+  #menuPrincipal{
+
+    width: 500px;
+    margin: 50px auto;
+    text-align: center;
+
+    }
+
+    button{
+
+        padding: 15px 30px;
+        border:none;
+        border-radius:  10px;
+        cursor:pointer;
+        font-size: 18px;
+       
+    }
+/Ahora el boton de iniciar
+   #btnIniciar{
+    
+    background-color:#00c853;
+    color:white;
+    margin-top: 20px;
+
+}
+
+/Efecto mouse 
+
+#btnIniciar:hover{
+
+background:#00e676;
+
+}
+
+#pantallaJuego,
+
+#pantallaFinal,
+
+#ranking{
+
+    display:none;
+
+}
+
+#tablero{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,100px);
+
+    gap:20px;
+
+    justify-content:center;
+
+    margin-top:30px;
+
+    }
+
+    #tablero button{
+
+        width:100px;
+        height:100px;
+        border-radius:15px;
+        transition:0,3s; 
+    }
+
+    #azul{
+        background:blue;
+        }
+    #rojo{
+        background:red;
+   }
+   #amarillo{
+    background:yellow;
+    }
+    #morado{
+        background:purple;
+        }
+    #naranja{
+        background:orange;
+        }
+    #rosa{
+        background:pink;
+        }
+    #cafe{
+        background:brown;
+     }
+    #gris{
+        background:grey;
+
+     }
+     
+   #blanco {
+    background:white;
+    }
+
+    
+    
